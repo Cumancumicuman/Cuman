@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7 Sifat Dasar Kejawen</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .bg-meditation-sketch {
+            background-image: url('https://placehold.co/1200x800/222/FFF?text=Sketsa+Meditasi');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            position: relative;
+        }
+        .bg-meditation-sketch::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.6);
+            z-index: 1;
+        }
+        .content {
+            position: relative;
+            z-index: 2;
+        }
+        .watak-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+            cursor: pointer;
+        }
+        .watak-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        .watak-icon {
+            width: 4rem;
+            height: 4rem;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+        }
+        .watak-name {
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+        .watak-nafsu {
+            font-size: 0.875rem;
+            color: #d1d5db;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white min-h-screen flex items-center justify-center p-4">
+    <div class="max-w-4xl mx-auto rounded-xl overflow-hidden shadow-2xl bg-gray-800">
+        <div class="bg-meditation-sketch text-white py-16 px-8 sm:px-12 md:px-16 text-center">
+            <div class="content">
+                <h1 class="text-4xl sm:text-5xl font-bold mb-4">7 Watak Dasar Manusia</h1>
+                <p class="text-lg font-light leading-relaxed">Infografis Visual Berdasarkan Filsafat Kejawen</p>
+            </div>
+        </div>
+
+        <div class="p-8 sm:p-12 md:p-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Watak 1: Watu (Batu) - Amarah -->
+            <div class="watak-item bg-gray-700 rounded-lg p-6">
+                <div class="watak-icon text-red-400">
+                    <i class="fas fa-mountain text-4xl"></i>
+                </div>
+                <h2 class="watak-name text-red-400">Watu (Batu)</h2>
+                <p class="watak-nafsu">Nafsu Amarah</p>
+            </div>
+
+            <!-- Watak 2: Banyu (Air) - Lauwamah -->
+            <div class="watak-item bg-gray-700 rounded-lg p-6">
+                <div class="watak-icon text-blue-400">
+                    <i class="fas fa-water text-4xl"></i>
+                </div>
+                <h2 class="watak-name text-blue-400">Banyu (Air)</h2>
+                <p class="watak-nafsu">Nafsu Lauwamah</p>
+            </div>
+
+            <!-- Watak 3: Angin - Supiah -->
+            <div class="watak-item bg-gray-700 rounded-lg p-6">
+                <div class="watak-icon text-gray-400">
+                    <i class="fas fa-wind text-4xl"></i>
+                </div>
+                <h2 class="watak-name text-gray-400">Angin</h2>
+                <p class="watak-nafsu">Nafsu Supiah</p>
+            </div>
+
+            <!-- Watak 4: Geni (Api) - Alukmah -->
+            <div class="watak-item bg-gray-700 rounded-lg p-6">
+                <div class="watak-icon text-yellow-400">
+                    <i class="fas fa-fire text-4xl"></i>
+                </div>
+                <h2 class="watak-name text-yellow-400">Geni (Api)</h2>
+                <p class="watak-nafsu">Nafsu Alukmah</p>
+            </div>
+
+            <!-- Watak 5: Bumi - Rodiah -->
+            <div class="watak-item bg-gray-700 rounded-lg p-6">
+                <div class="watak-icon text-lime-400">
+                    <i class="fas fa-leaf text-4xl"></i>
+                </div>
+                <h2 class="watak-name text-lime-400">Bumi</h2>
+                <p class="watak-nafsu">Nafsu Rodiah</p>
+            </div>
+
+            <!-- Watak 6: Rembulan (Bulan) - Mardiah -->
+            <div class="watak-item bg-gray-700 rounded-lg p-6">
+                <div class="watak-icon text-gray-200">
+                    <i class="fas fa-moon text-4xl"></i>
+                </div>
+                <h2 class="watak-name text-gray-200">Rembulan (Bulan)</h2>
+                <p class="watak-nafsu">Nafsu Mardiah</p>
+            </div>
+
+            <!-- Watak 7: Matahari - Mutmainah -->
+            <div class="watak-item bg-gray-700 rounded-lg p-6">
+                <div class="watak-icon text-amber-400">
+                    <i class="fas fa-sun text-4xl"></i>
+                </div>
+                <h2 class="watak-name text-amber-400">Matahari</h2>
+                <p class="watak-nafsu">Nafsu Mutmainah</p>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
